@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-01",
+ "mise_a_jour": "2026-12-02",
  "departements": [
   "63",
   "03",
@@ -71,6 +71,19 @@
   "conservation": 45
  },
  "offres": [
+  {
+   "titre": "Commercial(e) B to B Agence Web (69) (H/F)",
+   "entreprise": "MEOSIS",
+   "lieu": "69 - Lyon 9e Arrondissement",
+   "description": "RESPONSABILITÉS : La Mission : - Proposer auprès des professionnels (TPE/PME) des sites internet sur mesure et clé en main. - Présence en agence à Lyon (69) 2 jours par semaine. - Le reste de la semaine est consacré uniquement au terrain sur ton département 69. - Les compétences techniques ne sont pas nécessaires, car nous avons notre propre centre de formation pour t'apporter la méthodologie de v…",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9398454",
+   "publiee_le": "2026-12-02",
+   "source": "France Travail",
+   "recherche": "responsable e-commerce",
+   "ajoutee_le": "2026-12-02"
+  },
   {
    "titre": "Manager de Projets Marketing Digital & BtoB F/H - YUMENS",
    "entreprise": "YUMENS",
