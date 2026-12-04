@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-03",
+ "mise_a_jour": "2026-12-04",
  "departements": [
   "63",
   "03",
@@ -71,6 +71,32 @@
   "conservation": 45
  },
  "offres": [
+  {
+   "titre": "Social media manager (H/F)",
+   "entreprise": "Randstad professional",
+   "lieu": "69 - Lyon 1er Arrondissement",
+   "description": "Notre client est une agence média reconnue, portée par l'expertise technique, la proximité client et une culture d'équipe collaborative. Dans le cadre du développement de son pôle digital, l'agence recrute un(e) Responsable Paid Social Media confirmé(e) pour piloter l'un de ses comptes majeurs.Rattaché(e) à la direction du Pôle Digital, vous prenez le leadership stratégique, opérationnel et managé…",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9470231",
+   "publiee_le": "2026-12-04",
+   "source": "France Travail",
+   "recherche": "community manager",
+   "ajoutee_le": "2026-12-04"
+  },
+  {
+   "titre": "Chargé de contenu e-commerce (H/F)",
+   "entreprise": "Nom non communiqué",
+   "lieu": "69 - Rhône",
+   "description": "À propos du poste En tant que chargé ou chargée de contenu e-commerce, vous créez et optimisez les contenus numériques qui présentent les produits et facilitent leur découverte. Vous contribuez à une expérience en ligne claire et cohérente pour les client(e)s. Responsabilités * Rédigez, mettez à jour et publiez des contenus adaptés aux pages e-commerce, aux campagnes et aux réseaux sociaux. * Opti…",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9462104",
+   "publiee_le": "2026-12-03",
+   "source": "France Travail",
+   "recherche": "responsable e-commerce",
+   "ajoutee_le": "2026-12-04"
+  },
   {
    "titre": "Manager de projet Transverse Digital Workplace et Change Management (H/F)",
    "entreprise": "Groupe Talents Handicap",
