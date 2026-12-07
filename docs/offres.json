@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-06",
+ "mise_a_jour": "2026-12-07",
  "departements": [
   "63",
   "03",
@@ -71,6 +71,19 @@
   "conservation": 45
  },
  "offres": [
+  {
+   "titre": "Social Media Manager (H/F)",
+   "entreprise": "PANCARTE",
+   "lieu": "69 - Lyon 1er Arrondissement",
+   "description": "Pancarte est une agence créative, marketing et de production de contenu dans le vélo. Nous offrons des solutions à l'ensemble des acteurs du sport cycliste, sur la base d'expertises acquises sur le terrain, qui parlent aux passionnés et aux décideurs. On est une petite équipe avec de grandes ambitions ! Dans le cadre de notre développement, nous recherchons un.e Social Media Manager. Ta mission : …",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/217HJMZ",
+   "publiee_le": "2026-12-05",
+   "source": "France Travail",
+   "recherche": "community manager",
+   "ajoutee_le": "2026-12-07"
+  },
   {
    "titre": "Responsable logistique e-commerce B2C - CDI (H/F)",
    "entreprise": "M.G.F. SPORTS",
