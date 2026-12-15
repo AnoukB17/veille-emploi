@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-14",
+ "mise_a_jour": "2026-12-15",
  "departements": [
   "63",
   "03",
@@ -71,6 +71,19 @@
   "conservation": 45
  },
  "offres": [
+  {
+   "titre": "Chargé / Chargée marketing digital (H/F)",
+   "entreprise": "PERFHOMME Lyon",
+   "lieu": "69 - Lyon 3e Arrondissement",
+   "description": "Vous souhaitez rejoindre une entreprise internationale au croisement de l'ingénierie, de la digitalisation industrielle et du marketing digital B2B ? Notre client, TraceParts (www.traceparts.com) est l'une des principales plateformes de contenu CAO au monde. Utilisée par plus de 6,4 millions d'utilisateurs dans plus de 195 pays, elle permet aux ingénieurs et concepteurs d'accéder à des catalogues …",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/217QDZN",
+   "publiee_le": "2026-12-14",
+   "source": "France Travail",
+   "recherche": "marketing digital",
+   "ajoutee_le": "2026-12-15"
+  },
   {
    "titre": "Conseiller / Conseillère Beauté & Bien-être (Télétravail - E-commerce - Vente) (H/F)",
    "entreprise": "FM",
