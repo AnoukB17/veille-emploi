@@ -1,14 +1,14 @@
-Collecte du 16/12/2026 à 04:52 UTC
+Collecte du 16/12/2026 à 07:45 UTC
 
 ✅ France Travail, « chargé de projet e-commerce » : 0 offres
 ✅ France Travail, « chef de projet e-commerce » : 0 offres
-✅ France Travail, « responsable e-commerce » : 28 offres
-✅ France Travail, « e-commerce » : 83 offres
+✅ France Travail, « responsable e-commerce » : 27 offres
+✅ France Travail, « e-commerce » : 80 offres
 ✅ France Travail, « chef de projet digital » : 11 offres
 ✅ France Travail, « chef de projet web » : 16 offres
 ✅ France Travail, « webmarketing » : 1 offres
 ✅ France Travail, « marketing digital » : 18 offres
 ✅ France Travail, « community manager » : 6 offres
 ✅ France Travail, « traffic manager » : 2 offres
-🔎 165 offres collectées, 46 correspondent à tes critères
-✨ 2 nouvelle(s) offre(s) — 65 au total dans docs/offres.json
+🔎 161 offres collectées, 46 correspondent à tes critères
+✨ 0 nouvelle(s) offre(s) — 65 au total dans docs/offres.json
