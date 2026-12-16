@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-15",
+ "mise_a_jour": "2026-12-16",
  "departements": [
   "63",
   "03",
@@ -71,6 +71,32 @@
   "conservation": 45
  },
  "offres": [
+  {
+   "titre": "Graphiste E-commerce / Webdesigner - CDI (H/F)",
+   "entreprise": "Nom non communiqué",
+   "lieu": "69 - Anse",
+   "description": "L'entreprise : Rejoins un groupe e-commerce en forte croissance Gardenparty Group est un groupe e-commerce fondé à Lyon, spécialisé dans l'univers de la cuisine extérieure et de l'aménagement outdoor (Kokko, Verycook, Vivaplancha, Forest Grill.). Nous concevons et développons nos propres produits, distribués exclusivement en ligne, avec une ambition claire : devenir une référence européenne sur no…",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9808628",
+   "publiee_le": "2026-12-15",
+   "source": "France Travail",
+   "recherche": "e-commerce",
+   "ajoutee_le": "2026-12-16"
+  },
+  {
+   "titre": "Constatimmo - Chef / Cheffe de projet digital (H/F)",
+   "entreprise": "Constatimmo",
+   "lieu": "69 - Lyon 3e Arrondissement",
+   "description": "Constatimmo c'est 57 collaborateurs et 750 partenaires États des lieux et diagnostics immobiliers sur le territoire. Constatimmo est une entreprise dynamique et reconnue dans le domaine des services Immobiliers (Diagnostics immobiliers, États des lieux location, Assistance à livraison) à destination des professionnels. Nous accompagnons en particulier les administrateurs de biens et les syndics de…",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9808031",
+   "publiee_le": "2026-12-15",
+   "source": "France Travail",
+   "recherche": "chef de projet digital",
+   "ajoutee_le": "2026-12-16"
+  },
   {
    "titre": "Chef de projet Digital (H/F)",
    "entreprise": "AMILTONE",
