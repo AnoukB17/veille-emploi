@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-17",
+ "mise_a_jour": "2026-12-18",
  "departements": [
   "63",
   "03",
@@ -71,6 +71,19 @@
   "conservation": 45
  },
  "offres": [
+  {
+   "titre": "Chef de Projet Marketing Senior (Lyon) H/F",
+   "entreprise": "Fiducial",
+   "lieu": "69 - Lyon 9e Arrondissement",
+   "description": "Au sein de la Direction Marketing de FIDUCIAL, vous rejoignez l'équipe Marketing dédiée aux marchés financiers. Rattaché(e) à la Responsable Marketing, vous intervenez principalement sur le périmètre de FIDUCIAL Gérance, Société de Gestion spécialisée notamment dans les placements immobiliers (SCPI) et forestiers (GFI) et contribuez ponctuellement à des projets transverses aux différentes marques …",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/9879625",
+   "publiee_le": "2026-12-17",
+   "source": "France Travail",
+   "recherche": "chef de projet digital",
+   "ajoutee_le": "2026-12-18"
+  },
   {
    "titre": "Assistant chef de projet digital SEO & Trafic (H/F)",
    "entreprise": "Foncia",
