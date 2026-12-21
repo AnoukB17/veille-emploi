@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-20",
+ "mise_a_jour": "2026-12-21",
  "departements": [
   "63",
   "03",
@@ -71,6 +71,19 @@
   "conservation": 45
  },
  "offres": [
+  {
+   "titre": "Social Media Manager (H/F)",
+   "entreprise": "OCELLUS SERVICES",
+   "lieu": "69 - LYON",
+   "description": "Si tu es un-e gamer-euse avec un talent pour le storytelling et des contenus sociaux qui ont déjà fait leurs preuves, nous te voulons sur place, dans notre pôle créatif à Lyon, en France. Nous ne cherchons pas un-e « community manager corporate ». Nous cherchons un-e créateur-rice qui maîtrise la culture web, parle couramment le « gamer » et sait fédérer des communautés. Ce poste exige des compéte…",
+   "salaire_min": null,
+   "contrat": "CDD - 6 Mois",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/217VPHY",
+   "publiee_le": "2026-12-18",
+   "source": "France Travail",
+   "recherche": "marketing digital",
+   "ajoutee_le": "2026-12-21"
+  },
   {
    "titre": "Chef de Projet Marketing Senior (Lyon) H/F",
    "entreprise": "Fiducial",
