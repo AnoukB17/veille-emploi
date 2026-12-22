@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-21",
+ "mise_a_jour": "2026-12-22",
  "departements": [
   "63",
   "03",
@@ -71,6 +71,45 @@
   "conservation": 45
  },
  "offres": [
+  {
+   "titre": "CHEF DE PROJET e-Commerce (H/F)",
+   "entreprise": "DE BUSSAC MULTIMEDIA",
+   "lieu": "63 - CLERMONT FERRAND",
+   "description": "Une agence à taille humaine, 30 talents et des projets web variés : ça te tente ? Tu veux aider des marques à faire décoller leurs ventes en ligne, du premier atelier de cadrage jusqu'à l'optimisation de leur boutique ? DBM renforce son équipe à Clermont-Ferrand et recrute un Chef de projet e-commerce Les missions : Piloter la création, la refonte ou la migration de sites e-commerce (Shopify, WooC…",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/217XDRZ",
+   "publiee_le": "2026-12-22",
+   "source": "France Travail",
+   "recherche": "chargé de projet e-commerce",
+   "ajoutee_le": "2026-12-22"
+  },
+  {
+   "titre": "COMMERCIAL CONSULTANT DIGITAL (H/F)",
+   "entreprise": "DE BUSSAC MULTIMEDIA",
+   "lieu": "63 - CLERMONT FERRAND",
+   "description": "Rejoins DBM, agence digitale de 35 talents au cœur de Clermont-Ferrand. Depuis 1998, DBM accompagne des PME, des grands groupes et des collectivités sur leurs projets web et e-commerce : conseil et stratégie digitale, UX/UI, Shopify, plateformes sur mesure, IA appliquée. Notre croissance continue, et nous recherchons notre prochain(e) coéquipier(ère) commercial(e), un(e) vrai(e) ambassadeur(drice)…",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/217XHRG",
+   "publiee_le": "2026-12-22",
+   "source": "France Travail",
+   "recherche": "responsable e-commerce",
+   "ajoutee_le": "2026-12-22"
+  },
+  {
+   "titre": "CHEF DE PROJET DIGITAL (H/F)",
+   "entreprise": "DE BUSSAC MULTIMEDIA",
+   "lieu": "63 - CLERMONT FERRAND",
+   "description": "Une agence à taille humaine, 30 talents et des projets web variés : ça te tente ? DBM renforce son équipe à Clermont-Ferrand et recrute un Chef de projet digital pour accompagner ses clients dans leurs projets web, du cadrage à la mise en ligne et au-delà. Les missions : Piloter la création, la refonte ou la migration de sites web (WordPress, Drupal, Symfony, Strapi.) et accompagner nos clients da…",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/217XDBM",
+   "publiee_le": "2026-12-22",
+   "source": "France Travail",
+   "recherche": "chef de projet digital",
+   "ajoutee_le": "2026-12-22"
+  },
   {
    "titre": "Chargé de communication et marketing digital (H/F)",
    "entreprise": "CHRISTIAN MOREAU",
