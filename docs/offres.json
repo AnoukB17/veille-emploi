@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-12-22",
+ "mise_a_jour": "2026-12-23",
  "departements": [
   "63",
   "03",
@@ -71,6 +71,19 @@
   "conservation": 45
  },
  "offres": [
+  {
+   "titre": "Chef de projet web fonctionnel (H/F)",
+   "entreprise": "Groupe Talents Handicap",
+   "lieu": "63 - Puy-de-Dôme",
+   "description": "Description du poste : En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recrutements de collaborateurs en situation de handicap. Participant actuellement à l'un de nos forums. L'entreprise Atos recherche actuellement des profils : Rejoignez une aventure qui a du sens Vous aimez piloter des projets comp…",
+   "salaire_min": null,
+   "contrat": "CDI",
+   "lien": "https://candidat.francetravail.fr/offres/recherche/detail/0003212",
+   "publiee_le": "2026-12-23",
+   "source": "France Travail",
+   "recherche": "chef de projet web",
+   "ajoutee_le": "2026-12-23"
+  },
   {
    "titre": "CHEF DE PROJET e-Commerce (H/F)",
    "entreprise": "DE BUSSAC MULTIMEDIA",
