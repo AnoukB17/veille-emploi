@@ -1,4 +1,4 @@
-Collecte du 27/12/2026 à 20:57 UTC
+Collecte du 28/12/2026 à 14:27 UTC
 
 ❌ France Travail, recherche « chargé de projet e-commerce » (63,03,15,43,42) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
 
