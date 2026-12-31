@@ -1,14 +1,45 @@
-Collecte du 31/12/2026 à 13:13 UTC
+Collecte du 31/12/2026 à 18:15 UTC
 
-✅ France Travail, « chargé de projet e-commerce » : 1 offres
-✅ France Travail, « chef de projet e-commerce » : 1 offres
-✅ France Travail, « responsable e-commerce » : 15 offres
-✅ France Travail, « e-commerce » : 55 offres
-✅ France Travail, « chef de projet digital » : 8 offres
-✅ France Travail, « chef de projet web » : 10 offres
-✅ France Travail, « webmarketing » : 0 offres
-✅ France Travail, « marketing digital » : 17 offres
-✅ France Travail, « community manager » : 7 offres
-✅ France Travail, « traffic manager » : 1 offres
-🔎 115 offres collectées, 43 correspondent à tes critères
+❌ France Travail, recherche « chargé de projet e-commerce » (63,03,15,43,42) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « chargé de projet e-commerce » (69) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « chef de projet e-commerce » (63,03,15,43,42) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « chef de projet e-commerce » (69) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « responsable e-commerce » (63,03,15,43,42) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « responsable e-commerce » (69) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « e-commerce » (63,03,15,43,42) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « e-commerce » (69) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « chef de projet digital » (63,03,15,43,42) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « chef de projet digital » (69) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « chef de projet web » (63,03,15,43,42) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « chef de projet web » (69) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « webmarketing » (63,03,15,43,42) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « webmarketing » (69) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « marketing digital » (63,03,15,43,42) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « marketing digital » (69) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « community manager » (63,03,15,43,42) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « community manager » (69) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « traffic manager » (63,03,15,43,42) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+❌ France Travail, recherche « traffic manager » (69) : HTTP Error 404: Not Found — 404 Not Found: Requested route ('gw017-apigatewaypeio-gateway-redis-prod.apps.tas-prod.pole-emploi.intra') does not exist.
+
+🔎 0 offres collectées, 0 correspondent à tes critères
 ✨ 0 nouvelle(s) offre(s) — 75 au total dans docs/offres.json
+❌ Aucune source n'a fonctionné : regarde les messages ci-dessus.
